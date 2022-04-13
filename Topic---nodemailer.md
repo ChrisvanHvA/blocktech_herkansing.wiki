@@ -13,7 +13,7 @@ Als allereerst had ik in HTML een paar input fields en textareas geplaatst met e
 Daarna heb ik het javascript bestand de ingevoerde textareas laten ophalen en gezorgd dat de submitknop niet de pagina herlaad.
 hierna heb ik gebruik gemaakt van AJAX (asynchronous JavaScript and XML)
 AJAX XHR haalt informatie op uit een URL zonder dat de hele pagina hoeft te herladen, zo verstoord het de gebruiker niet al te veel.
-(https://user-images.githubusercontent.com/90341211/163137123-6bbfeb4e-6ced-45bf-9a13-456505eb9b0a.png)
+[[https://user-images.githubusercontent.com/90341211/163137123-6bbfeb4e-6ced-45bf-9a13-456505eb9b0a.png]]
 de stringify maakt er een json van die vervolgens na de submit doorgestuurd wordt.
 
 in de app.js wordt het opgehaald en en via de nodemailer doorgestuurd naar de ingevoerde email, de 'subject' is de ingevoerde emailadres van de gebruiker en de text in de email is wat de gebruiker in het 'textarea'.
