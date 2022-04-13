@@ -8,5 +8,5 @@ Met handlebars worden alle partials opgehaald, deze vormen de layout voor de web
 de If/else statements zorgen ervoor dat wanneer er geen data is om te displayen, er ook nog een zero state is 
 die de gebruiker onderweg helpt met het maken van matches.
 
-<img src="https://user-images.githubusercontent.com/90341211/163142099-f7aaad08-38ea-4bde-94de-56e23d54a85f.png>
+[[https://user-images.githubusercontent.com/90341211/163142099-f7aaad08-38ea-4bde-94de-56e23d54a85f.png]]
 de JS checkt eerst of de gebruiker is ingelogd, zo niet wordt hij naar de login pagina verwezen, vervolgens haalt hij alle gebruikers die een match zijn op - de gebruiker zelf en voegt hij de styling toe aan de opgehaalde informatie.
