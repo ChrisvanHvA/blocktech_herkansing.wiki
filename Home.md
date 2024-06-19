@@ -1,8 +1,12 @@
-Dit is mijn tweede versie voor het Project tech,
+# Block-tech Herkansing's Wiki
 
-De originele repository is nog te vinden via deze link: https://github.com/ChrisvanHvA/Blocktech22
+De originele repository is nog te vinden [Via deze link](https://github.com/sasjakoning/blok-tech-2022-groepoek)
 
-De reden waarom ik niet verder ben gegaan met de code van mijn vorige project is omdat ik in een groepje ben terecht gekomen waarin de basis structuur een stuk netter was en er niet veel behoefte was om met mijn individuele code een feature te maken en toe te voegen.
+In deze wiki documenteer ik al het werk dat ik gedaan heb, de onderzoek die ik deed om  mijn werk te maken en reflecteer ik op wat er gemaakt is.
 
-Om te compenseren heb ik daarom een nieuwe pagina gemaakt met de feature die de personen laat zien waarmee je gematched hebt, ook heb ik een aantal partials in handlebars gemaakt die mijn mede teamgenoten op hun pagina's konden toevoegen
+## Documentatie  structuur
+De documentatie zal gefocust zijn op de twee  onderdelen van  Block tech die ik moest herkansen, in de sidebar zal ik de wiki pagina's onderscheiden op Frontend en Project tech om het overzichtelijk te houden.
 
+## Concept
+
+Deze dating app is speciaal voor gamers en helpt je om nieuwe vrienden of zelfs een date te vinden binnen de gamingcommunity. Je kunt je profiel linken met platforms zoals Discord, Battle.net en Steam, zodat anderen makkelijk je game-accounts kunnen zien en verbinden. Het matchen is gedesigned alsof je een deck speelkaarten shuffled. Perfect om nieuwe gamebuddies te vinden en misschien zelfs een date te krijgen!
