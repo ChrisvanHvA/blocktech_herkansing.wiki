@@ -11,3 +11,5 @@ De documentatie zal gefocust zijn op de twee  onderdelen van  Block tech die ik 
 
 Deze dating app is speciaal voor gamers en helpt je om nieuwe vrienden of zelfs een date te vinden binnen de gamingcommunity. Je kunt je profiel linken met platforms zoals Discord, Battle.net en Steam, zodat anderen makkelijk je game-accounts kunnen zien en verbinden. Het matchen is gedesigned alsof je een deck speelkaarten shuffled. Perfect om nieuwe gamebuddies te vinden en misschien zelfs een date te krijgen!
 
+![image](https://github.com/ChrisvanHvA/blocktech_herkansing/assets/90341211/91b4189d-979b-4556-b3ea-d7dbdd24223a)
+
