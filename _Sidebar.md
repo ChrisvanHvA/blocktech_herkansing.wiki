@@ -1,5 +1,5 @@
 ## Home
-* [🏠Introductie](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki)
+* [🏠Home](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki)
 * [🏠Introductie](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Introductie)
 
 
