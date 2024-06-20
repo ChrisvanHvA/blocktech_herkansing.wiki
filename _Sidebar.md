@@ -8,10 +8,6 @@
 
 * [🚩Coding standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/coding)
 * [💻Github standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/github)
-### Week overzichten
-* [🦠Week 1](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-1)
-* [🧸Week 2](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-1)
-* [🎃Week 3](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-3)
 
 
 ## Frontend Development
