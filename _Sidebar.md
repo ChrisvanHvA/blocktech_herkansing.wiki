@@ -5,7 +5,6 @@
 
 ## Project Tech
 * [💡Idee en concepten](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/concept)
-
 * [🚩Coding standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/coding)
 * [💻Github standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/github)
 
@@ -15,7 +14,7 @@
 * [💻 Contributies](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Design)
 
 
-### Week overzichten
+## Week overzichten
 * [🦠Week 1](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-1)
 * [🧸Week 2](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-1)
 * [🎃Week 3](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-3)
