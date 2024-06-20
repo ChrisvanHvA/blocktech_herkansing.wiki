@@ -1,6 +1,6 @@
 ## Home
 * [🏠Home](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki)
-* [🏠Introductie](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Introductie)
+* [📚Introductie](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Introductie)
 
 
 ## Project Tech
@@ -15,7 +15,10 @@
 
 
 ## Frontend Development
-* [🎨 Design](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/%F0%9F%8E%A8-Design)
+* [🎨 Design](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Design)
+* [💻 Contributies](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Design)
+
+
 ### Week overzichten
 * [🦠Week 1](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-1)
 * [🧸Week 2](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-1)
