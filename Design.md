@@ -1,6 +1,7 @@
 # Orientatie en style ontwikkeling
 Ik begon eerst met het ontwikkelen van een concept voor een dating app, waarbij je  voor iemand  moest vechten om ze te mogen daten. 
-![image](https://github.com/ChrisvanHvA/blocktech_herkansing/assets/90341211/5182e80c-c252-46f9-bcc8-6a05b8f99fa4)
+
+![image](https://github.com/ChrisvanHvA/blocktech_herkansing/assets/90341211/c9093fdc-1a0d-4cb6-9185-0cd69315063f)
 
 
 # Inspiratiebronnen
@@ -11,6 +12,7 @@ De design die we als een team gingen maken moest een fijne kleur hebben voor don
 
 # Styleguide
 De kleurpalet gaat als volgt:
+
 ![image](https://github.com/ChrisvanHvA/blocktech_herkansing/assets/90341211/8040570d-be36-4f56-afd6-64e43dae5792)
 
 De hoofdkleur is paars, alle elementen op de pagina's hebben wit als achtergrondkleur om de teksten leesbaar te houden. 
