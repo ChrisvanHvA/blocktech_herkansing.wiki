@@ -11,8 +11,11 @@
 
 ## Frontend Development
 * [🎨 Design](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Design)
-* [💻 Contributies](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Design)
 
+
+## Backend Development
+* [🎨 Design](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Design)
+* [💻 Individueel: Matches](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Individueel-%E2%80%90-Matches)
 
 ## Week overzichten
 * [🦠Week 1](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-1)
