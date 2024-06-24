@@ -112,4 +112,6 @@ const getLoveData = async (name1, name2) => {
   }
 }
 ````
+De vernieuwde versie stuurt de gegevens op met de router.post, daarna haalt hij de gegevens op door te fetchen, daarna wordt het opgehaald en op de pagina geshowcased.
+
 bronvermelding: https://apiverve.com/marketplace/api/lovecalculator
