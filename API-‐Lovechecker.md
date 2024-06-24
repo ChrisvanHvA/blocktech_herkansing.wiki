@@ -31,8 +31,7 @@ async function getLoveCalculation(name1, name2) {
         return data;
     } catch (error) {
         console.error('Error fetching love calculation:', error);
-    }
-}
+    }}
 // wachten tot het formulier ingevuld is en gesubmit is
 document.getElementById('loveForm').addEventListener('submit', async (event) => {
     event.preventDefault();
