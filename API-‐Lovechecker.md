@@ -33,7 +33,6 @@ async function getLoveCalculation(name1, name2) {
         console.error('Error fetching love calculation:', error);
     }
 }
-
 // wachten tot het formulier ingevuld is en gesubmit is
 document.getElementById('loveForm').addEventListener('submit', async (event) => {
     event.preventDefault();
@@ -50,7 +49,6 @@ console.log(result.data.lovePercentage);
     const progressBar = document.getElementById('progressBar');
     progressBar.style.width = `${result.data.lovePercentage}`;
     progressBar.innerText = `${result.data.lovePercentage}`;
-
 });`
 Deze versie maakte een snelle api request, en verwerkt de resultaten naar de pagina, om het een beetje interessanter te maken is er ook een balk die vult met hoe hoger het percentage is.
 
