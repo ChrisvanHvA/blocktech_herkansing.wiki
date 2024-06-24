@@ -4,7 +4,8 @@
 De Love Calculator API vis een leuke tool waarmee je de compatibiliteit tussen twee namen kunt berekenen. Het werkt eenvoudig: je stuurt de namen van twee personen naar de API, en die geeft je een percentage en een beschrijving terug die aangeeft hoe goed deze twee bij elkaar passen.
 
 Het toevoegen had ik eerst client sided gedaan: 
-`const apiKey = "4";
+````
+const apiKey = "4";
 const endpoint = 'https://api.apiverve.com/v1/lovecalculator';
 
 // api uitvoeren
@@ -48,7 +49,9 @@ console.log(result.data.lovePercentage);
     const progressBar = document.getElementById('progressBar');
     progressBar.style.width = `${result.data.lovePercentage}`;
     progressBar.innerText = `${result.data.lovePercentage}`;
-});`
+});
+````
+
 Deze versie maakte een snelle api request, en verwerkt de resultaten naar de pagina, om het een beetje interessanter te maken is er ook een balk die vult met hoe hoger het percentage is.
 
 ## Het probleem:
