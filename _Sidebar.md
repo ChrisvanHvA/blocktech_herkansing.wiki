@@ -4,9 +4,9 @@
 
 
 ## Project Tech
-* [💡Idee en concepten](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/concept)
-* [🚩Coding standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/coding)
-* [💻Github standards](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/github)
+* [💡Idee](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Idee)
+* [🚩Coding standards](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Coding-standards)
+* [💻Github standards](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Github-standards)
 
 
 ## Frontend Development
@@ -17,8 +17,10 @@
 ## Backend Development
 * [🎨 Design](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Design)
 * [💻 Individueel: Matches](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Individueel-%E2%80%90-Matches)
+* [💻 Topic: Nodemailer](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Topic---nodemailer)
+
 
 ## Week overzichten
-* [🦠Week 1](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-1)
-* [🧸Week 2](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-1)
-* [🎃Week 3](https://github.com/sasjakoning/blok-tech-2022-groepoek/wiki/Proces#week-3)
+* [🦠Week 1](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/voortgang#week-1)
+* [🧸Week 2](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/voortgang#week-2)
+* [🎃Week 3](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/voortgang#week-3)
