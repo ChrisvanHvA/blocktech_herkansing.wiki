@@ -3,6 +3,10 @@
 
 De Love Calculator API vis een leuke tool waarmee je de compatibiliteit tussen twee namen kunt berekenen. Het werkt eenvoudig: je stuurt de namen van twee personen naar de API, en die geeft je een percentage en een beschrijving terug die aangeeft hoe goed deze twee bij elkaar passen.
 
+## Concept
+Het idee kwam van herrinering die ik vroeger had, waarbij mijn klasgenootjes altijd naar websites gingen zoals [deze](http://www.mylovecal.com/) om te kijken wie samen zouden kunnen daten. dit leek mij wel een leuke toevoeging op de applicatie die ik met mijn team had gebouwd.
+
+
 Het toevoegen had ik eerst client sided gedaan: 
 ````
 const apiKey = "4";
