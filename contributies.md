@@ -9,6 +9,10 @@
 
 html (handlebars partials)
 
+[lovemeter.hbs](https://github.com/ChrisvanHvA/blocktech_herkansing/blob/main/views/partials/lovemeter.hbs)
+
+[warning.hbs](https://github.com/ChrisvanHvA/blocktech_herkansing/blob/main/views/partials/warning.hbs)
+
 [smallCard.hbs](https://github.com/ChrisvanHvA/blocktech_herkansing/blob/main/views/partials/smallCard.hbs)
 
 [navBar.hbs](https://github.com/ChrisvanHvA/blocktech_herkansing/blob/main/views/partials/navBar.hbs)
