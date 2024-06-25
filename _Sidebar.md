@@ -11,7 +11,8 @@
 
 ## Frontend Development
 * [🎨 Design](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Design)
-* [🎨 API - Lovechecker](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Design)
+* [🎨 API - Lovechecker](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/API-%E2%80%90Lovechecker)
+* [🎨 Browser API](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Browser-API)
 
 ## Backend Development
 * [🎨 Design](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Design)
