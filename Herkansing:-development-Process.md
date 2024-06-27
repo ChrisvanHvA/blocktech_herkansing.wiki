@@ -34,5 +34,23 @@ Na wat onderzoek kwam ik tot de conclusie dat er nog wat oude get requests in za
 
 Na het opschonen was het opgelost en stond de applicatie weer gedeployed!
 
+## Stap 2 - Functionaliteiten fixen
+
+Er waren nog een paar functies die niet werkte en een paar foutjes die in het project waren gebleven.
+
+Hier is een klein lijstje:
+
+* Op de matches pagina werkte de "remove match" knop niet, hier is een functie voor geschreven.
+* Op de profile page stonden er een paar incorrecte texten, ook waren de gegevens voor leeftijd en lengte invullen een beetje raar, hier is een nieuwe input, tekst en styling toegepast.
+* De achtergrond op bepaalde schermen zoals de inlog was verdwenen, die is weer toegevoegd.
+* Er was niks om mensen te stoppen om de app op mobile te openen, wanneer deze niet geoptimaliseerd is voor mobiele schermen, nu komt er een error wanneer je dit probeert.
+
+Ook zijn er extra's toegevoegd, zoals:
+
+* Reversible profielkaarten, met leuke speelkaart achterkantjes!
+* Styling voor bepaalde knoppen, extra hoverstates voor verduidelijking, en animaties op bepaalde iconen.
+* Styling op de email-form wanneer je iemand wilt reporten.
+* Een nieuwe pagina! de lovemeter:  [lovemeter documentatie](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/API-%E2%80%90Lovechecker)
+* Browser Api: Fullscreen mode: [Fullscreen documentatie](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Browser-API)
 
 
