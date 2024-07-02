@@ -7,7 +7,7 @@
 * [💡Idee](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Idee)
 * [🚩Coding standards](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Coding-standards)
 * [💻Github standards](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Github-standards)
-* [ Herkansing: development process](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Github-standards)
+* [🧩 Herkansing: development process](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Herkansing:-development-Process)
 * [🧑‍💻Contributies](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/contributies)
 
 ## Frontend Development
