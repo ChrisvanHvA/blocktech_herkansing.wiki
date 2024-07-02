@@ -8,6 +8,17 @@ Voordat we in een groep waren ingedeeld, had iedereen zelf een feature gemaakt. 
 
 Aangezien we alle vijf werkende features hadden, of alleen maar kleine tweaks moesten maken, hoefden we alleen nog maar een onderwerp te bedenken. Na een tijdje overleggen hebben we besloten om de applicatie voor gamers te maken. Met dit onderwerp kun je goed filteren op soorten games, platforms etc. Romy had een foodbuddy filter gemaakt, maar het onderwerp games/gaming viel meer in de smaak bij de groep.
 
+
+***
+
+## Onderzoek
+Eenzaamheid in gaming:
+
+Een studie onder Poolse gamers benadrukte de link tussen gameverslaving, depressieve symptomen en eenzaamheid. Het bleek dat gamen soms kan dienen als een coping mechanisme voor individuen die eenzaamheid of depressie ervaren. ​ ([bron](https://ideas.repec.org/a/gam/jijerp/v19y2022i16p10438-d894347.html))​.
+
+Gamers ervaren vaak unieke uitdagingen als het gaat om daten. Hun intense toewijding aan gamen kan het moeilijk maken om relaties in balans te houden, wat leidt tot misverstanden en frustratie. Gamers besteden meestal het grootste deel van hun vrije tijd aan gamen, waardoor hun partners zich soms verwaarloosd of onbelangrijk kunnen voelen. Bovendien kunnen maatschappelijke oordelen over gamen als hobby extra druk veroorzaken, waardoor het moeilijk is voor gamers om partners te vinden die hun hobby begrijpen en accepteren​  ([bron](https://rebootlovelife.com/dating-a-gamer/))​.
+
+Een goede oplossing zou zijn om gamers te matchen met andere gamers om te helpen bij deze eenzaamheid en depressie, ook kunnen ze dan hun toewijding en passie met elkaar delen, waardoor ze meer verbonden met elkaar zullen  voelen.
 ***
 
 ## Concept
