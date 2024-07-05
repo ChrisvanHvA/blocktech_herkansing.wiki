@@ -1,14 +1,15 @@
 ## Home
-* [🏠Home](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki)
-* [📚Introductie](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Introductie)
+* [🏠 Home](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki)
+* [📚 Introductie](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Introductie)
 
 
 ## Project Tech
-* [💡Idee](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Idee)
-* [🚩Coding standards](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Coding-standards)
-* [💻Github standards](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Github-standards)
+* [💡 Idee](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Idee)
+* [🚩 Coding standards](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Coding-standards)
+* [💻 Github standards](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Github-standards)
+* [💼 Job stories](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/contributies)
 * [🧩 Herkansing: development process](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Herkansing:-development-Process)
-* [🧑‍💻Contributies](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/contributies)
+* [🧑‍💻 Contributies](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/contributies)
 
 ## Frontend Development
 * [🎨 Design](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/Design)
@@ -22,6 +23,6 @@
 
 
 ## Week overzichten
-* [🦠Week 1](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/voortgang#week-1)
-* [🧸Week 2](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/voortgang#week-2)
-* [🎃Week 3](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/voortgang#week-3)
+* [🦠 Week 1](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/voortgang#week-1)
+* [🧸 Week 2](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/voortgang#week-2)
+* [🎃 Week 3](https://github.com/ChrisvanHvA/blocktech_herkansing/wiki/voortgang#week-3)
