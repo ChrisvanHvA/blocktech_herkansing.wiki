@@ -1,8 +1,7 @@
 # Github standards
 
 Om een beter beeld te krijgen van onze voortgang en backups, gebruiken wij Github. 
-
-Om Github consistent te gebruiken houden wij ons aan een aantal standaarden.
+Deze standards zijn opgesteld om de kwaliteit, leesbaarheid en maintenance van onze code makkelijker te maken. Door deze standaarden te volgen, kunnen we efficiënter samenwerken en ervoor zorgen dat onze Github leesbaar en toegankelijk is voor zowel huidige als toekomstige developers.
 
 
 ## Berichten
