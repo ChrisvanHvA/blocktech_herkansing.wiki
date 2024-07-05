@@ -1,6 +1,17 @@
-# Coding standards
 
 Om met het team een zo netjes en consistent mogelijke code te houden hebben wij een aantal regels over het schrijven van code en alles daar omheen.
+Deze coding standards zijn opgesteld om de kwaliteit, leesbaarheid en onderhoud van onze code te waarborgen. 
+
+Door de richtlijnen te volgen, kunnen we efficiënter samenwerken en ervoor zorgen dat onze code begrijpelijk en toegankelijk is voor zowel huidige als toekomstige developers.
+
+## algemeen
+- Gebruik duidelijke namen voor variabelen, functies en klassen.
+- Vermijd afkortingen, tenzij het duidelijke zijn.
+- probeer zoveel mogelijk comments toe te voegen, zodat de code op latere momenten makkelijk te snappen is.
+- Schrijf documentatie voor alle belangrijke functies en klassen.
+- Als je twee woorden wilt gebruiken bij een benaming, geef de tweede woord een hoofdletter (nieuweFunctie)
+- Voer regelmatig codereviews uit met teamgenoten, zodat iedereen op een lijn blijft en we elkaars fouten kunnen spotten.
+
 
 ## HTML
 - Gebruik zo min mogelijk `<div>`'s. Probeer hier meer semantisch correcte tags voor te gebruiken zoals `<section>` of `<article>`. [Bekijk hier een lijst van mogelijke tags](https://developer.mozilla.org/en-US/docs/Web/HTML/Element)
