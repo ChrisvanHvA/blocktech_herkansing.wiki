@@ -22,11 +22,11 @@ Om te zorgen dat de applicatie goed aansluit bij de eisen van onze gebruikers, i
      - Implementeer een inlogsysteem zodat de gebruiker een personal ervaring kan hebben
      - Zorg voor beveiliging zoals encryption van gegevens op de database
 
-   - **Profiel Wijzigen (Job Story 3):**
+ - **Profiel Wijzigen (Job Story 3):**
      - Voeg een profielpagina toe waar gebruikers hun informatie kunnen bijwerken (bijv. profielfoto, bio, gamevoorkeuren)
      - Sla de profielinformatie op in de database en zorg voor de mogelijkheid om deze bij te werken
 
-   - **Liken en Disliken (Job Story 4):**
+ - **Liken en Disliken (Job Story 4):**
      - Implementeer de functionaliteit om profielen te liken en disliken
      - Voeg een extra filter toe voor platformvoorkeuren (bijv. PC, PlayStation, Xbox)
      - Zorg ervoor dat gebruikers alleen profielen zien van mensen die op hetzelfde platform spelen
