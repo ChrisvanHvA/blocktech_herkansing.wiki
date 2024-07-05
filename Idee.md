@@ -20,6 +20,14 @@ Gamers ervaren vaak unieke uitdagingen als het gaat om daten. Hun intense toewij
 
 Een goede oplossing zou zijn om gamers te matchen met andere gamers om te helpen bij deze eenzaamheid en depressie, ook kunnen ze dan hun toewijding en passie met elkaar delen, waardoor ze meer verbonden met elkaar zullen  voelen.
 ***
+## Persona
+Mark, de eenzame gamer.
+Mark is 28 jaar oud en een gepassioneerde gamer. Hij werkt als softwareontwikkelaar en brengt zijn vrije tijd graag door achter zijn computer, verdiept in de nieuwste games. Mark heeft een gezellige vriendengroep online waarmee hij regelmatig speelt, maar zijn liefdesleven is een ander verhaal. Hij heeft moeite om een balans te vinden tussen zijn gaming hobby en daten.
+
+Elke keer dat hij probeert iemand te ontmoeten, voelt hij zich ongemakkelijk en begrijpt de ander vaak zijn passie voor gamen niet. Dit leidt tot frustraties en misverstanden. Mark begon zich af te vragen of er iemand zou zijn die zijn liefde voor games zou begrijpen en delen.
+
+Op een dag ontdekte Mark een app genaamd Datebattle. Deze app is speciaal ontworpen voor gamers die op zoek zijn naar liefde én nieuwe gamepartners. Hij was meteen enthousiast en meldde zich aan. Via Datebattle ontmoette hij mensen die zijn passie deelden en was hij eindelijk in staat om een connectie te maken zonder zich te hoeven verantwoorden over de hoeveelheid tijd die hij aan gamen besteedt.
+
 
 ## Concept
 
