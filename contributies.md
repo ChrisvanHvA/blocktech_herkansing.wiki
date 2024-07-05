@@ -7,7 +7,7 @@
 [lovemeter.hbs](https://github.com/ChrisvanHvA/blocktech_herkansing/blob/main/views/lovemeter.hbs)
 
 
-html (handlebars partials)
+## html (handlebars partials)
 
 [lovemeter.hbs](https://github.com/ChrisvanHvA/blocktech_herkansing/blob/main/views/partials/lovemeter.hbs)
 
